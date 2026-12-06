@@ -13,8 +13,7 @@
     "open:android": "npx cap open android",
     "open:ios": "npx cap open ios",
     "mobile:android": "npm run sync:android && npm run open:android",
-    "mobile:ios": "npm run sync:ios && npm run open:ios",
-    "test": "node --test test/*.test.js"
+    "mobile:ios": "npm run sync:ios && npm run open:ios"
   },
   "dependencies": {
     "@capacitor/android": "^6.2.0",

@@ -15,17 +15,3 @@ ios/App/App/public/
 *.iml
 output/
 .tmp/
-# Publish hygiene & bloat exclusions
-.env
-.env.*
-!.env.example
-.npm-cache/
-.build/
-DerivedData/
-.gradle/
-__pycache__/
-.venv/
-coverage/
-*.apk
-*.aab
-*.ipa
